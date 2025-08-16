@@ -1,0 +1,15 @@
+[project]
+name = "dossier-sans-titre"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.116.1",
+    "fastapi-pagination>=0.13.3",
+    "sqlalchemy>=2.0.43",
+    "faker>=37.5.3",
+]
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.3.0",
+]
