@@ -83,33 +83,6 @@ wheels = [
 ]
 
 [[package]]
-name = "dossier-sans-titre"
-version = "0.1.0"
-source = { virtual = "." }
-dependencies = [
-    { name = "faker" },
-    { name = "fastapi", extra = ["standard"] },
-    { name = "fastapi-pagination" },
-    { name = "sqlalchemy" },
-]
-
-[package.dev-dependencies]
-dev = [
-    { name = "pre-commit" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "faker", specifier = ">=37.5.3" },
-    { name = "fastapi", extras = ["standard"], specifier = ">=0.116.1" },
-    { name = "fastapi-pagination", specifier = ">=0.13.3" },
-    { name = "sqlalchemy", specifier = ">=2.0.43" },
-]
-
-[package.metadata.requires-dev]
-dev = [{ name = "pre-commit", specifier = ">=4.3.0" }]
-
-[[package]]
 name = "email-validator"
 version = "2.2.0"
 source = { registry = "https://pypi.org/simple" }
@@ -195,6 +168,33 @@ sdist = { url = "https://files.pythonhosted.org/packages/a9/2e/3b6e5016affc310e5
 wheels = [
     { url = "https://files.pythonhosted.org/packages/e5/a6/5aa862489a2918a096166fd98d9fe86b7fd53c607678b3fa9d8c432d88d5/fastapi_cloud_cli-0.1.5-py3-none-any.whl", hash = "sha256:d80525fb9c0e8af122370891f9fa83cf5d496e4ad47a8dd26c0496a6c85a012a", size = 18992, upload-time = "2025-07-28T13:30:47.427Z" },
 ]
+
+[[package]]
+name = "fastapi-json-query"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "faker" },
+    { name = "fastapi", extra = ["standard"] },
+    { name = "fastapi-pagination" },
+    { name = "sqlalchemy" },
+]
+
+[package.dev-dependencies]
+dev = [
+    { name = "pre-commit" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "faker", specifier = ">=37.5.3" },
+    { name = "fastapi", extras = ["standard"], specifier = ">=0.116.1" },
+    { name = "fastapi-pagination", specifier = ">=0.13.3" },
+    { name = "sqlalchemy", specifier = ">=2.0.43" },
+]
+
+[package.metadata.requires-dev]
+dev = [{ name = "pre-commit", specifier = ">=4.3.0" }]
 
 [[package]]
 name = "fastapi-pagination"
