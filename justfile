@@ -1,3 +1,4 @@
+[private]
 default:
     @just --list --list-prefix " ➫ " --unsorted
 
@@ -19,5 +20,5 @@ test:
     @uv run pre-commit run --all-files
 
 # Run the API
-run:
-    @fastapi run {{APP_ENTRYPOINT}}
+serve: install
+    @uv run fastapi run {{APP_ENTRYPOINT}}

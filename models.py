@@ -33,13 +33,13 @@ Base.metadata.create_all(bind=engine)
 
 
 class Hero(BaseModel):
-    name: str = Field(..., examples="Iron Man")
-    power: str = Field(..., examples="Genius-level intellect")
+    name: str = Field(..., examples=["Iron Man"])
+    power: str = Field(..., examples=["Genius-level intellect"])
 
 
 class Preference(BaseModel):
-    theme: str = Field(..., examples="dark")
-    language: str = Field(..., examples="fr")
+    theme: str = Field(..., examples=["dark"])
+    language: str = Field(..., examples=["fr"])
     heros: list[Hero] = Field(
         ...,
         examples=[
@@ -51,18 +51,20 @@ class Preference(BaseModel):
 
 # Modèle de base pour les utilisateurs
 class UserOut(BaseModel):
-    name: str = Field(..., examples="Steve")
-    surname: str = Field(..., examples="Rogers")
+    name: str = Field(..., examples=["Steve"])
+    surname: str = Field(..., examples=["Rogers"])
     preferences: Preference = Field(
         ...,
-        examples={
-            "theme": "dark",
-            "language": "fr",
-            "heros": [
-                {"name": "Iron Man", "power": "Genius-level intellect"},
-                {"name": "Captain America", "power": "Super soldier serum"},
-            ],
-        },
+        examples=[
+            {
+                "theme": "dark",
+                "language": "fr",
+                "heros": [
+                    {"name": "Iron Man", "power": "Genius-level intellect"},
+                    {"name": "Captain America", "power": "Super soldier serum"},
+                ],
+            }
+        ],
     )
 
 

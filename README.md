@@ -1,4 +1,15 @@
-# FastAPI x JSONB queries
+# FastAPI x JSONB queries - A quick example
+
+## Pre-requisites
+
+- [UV](https://docs.astral.sh/uv/) 0.8+
+- [Just](https://github.com/casey/just) 1.41+
+
+## Run the app
+
+```bash
+just serve
+```
 
 ## How to query a fastapi application using json functions ( Sqlite example )
 
@@ -15,3 +26,7 @@ In PostgreSQL, we can use the JSONB data type directly via the sqlalchemy.dialec
 ## Creating Fake data
 
 We used the well-known [Faker library](https://github.com/joke2k/faker) to generate fake data for our application.
+
+## Author
+
+- [CAprogs](https://github.com/CAprogs)
